@@ -10,8 +10,7 @@ A montagem foi realizada em uma protoboard utilizando um LED conectado à porta 
 
 ### 2. Dificuldades Encontradas e Soluções Aplicadas
 
-* **Reconhecimento das portas seriais:** A IDE inicialmente não identificava o canal de comunicação correto para realizar o upload do firmware para a placa.
-    * *Solução:* Foi feita uma verificação manual das portas seriais ativas no sistema operacional para selecionar a porta COM correta correspondente ao Node32S conectado.
+
 * **Dúvidas em relação ao resistor:** Incerteza sobre o valor ideal de resistência para limitar a corrente do LED de forma segura e estabilizar o divisor de tensão para a leitura analógica do LDR.
     * *Solução:* Foi realizada a análise analógica dos limites do circuito e o dimensionamento dos componentes para garantir a precisão dos dados coletados e a integridade do hardware.
 
