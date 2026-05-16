@@ -18,7 +18,7 @@ A montagem foi realizada em uma protoboard utilizando o microcontrolador Node32S
 
 ### 3. Contribuições dos Integrantes
 
-* **Pedro Henrique Belota Gadelha:** Responsável pela montagem física do circuito na protoboard, dimensionamento e conexões de hardware, testes práticos de bancada e pela elaboração, estruturação e redação técnica desta documentação na Wiki do GitHub.
+* **Pedro Henrique Belota Gadelha:** Responsável pela montagem física do circuito na protoboard, dimensionamento e conexões de hardware, testes práticos de bancada e pela elaboração, estruturação desta documentação na Wiki do GitHub.
 * **Miguel Oliveira Moraes de Souza:** Responsável pelo desenvolvimento da solução do código-fonte do firmware, implementação da lógica do protocolo de comandos seriais e configuração do ambiente na Arduino IDE.
 
 ### 4. Código-Fonte Final
