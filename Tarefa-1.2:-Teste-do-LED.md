@@ -5,7 +5,7 @@
 Esta seção documenta a integração do sensor LDR ao Node32S, a resolução de problemas de hardware/software e o código final do protocolo de comunicação.
 
 ### 1. Circuito Físico
-A montagem foi realizada em uma protoboard utilizando o microcontrolador Node32S, com um LED conectado à porta digital 18.
+A montagem foi realizada em uma protoboard utilizando um LED conectado à porta digital 18.
 
 
 ### 2. Dificuldades Encontradas e Soluções Aplicadas
