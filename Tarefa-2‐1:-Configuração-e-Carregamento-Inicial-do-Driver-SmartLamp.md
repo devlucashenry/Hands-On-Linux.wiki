@@ -16,3 +16,6 @@ Para descarregar o módulo, foi utilizado o comando "sudo rmmod probe_2025", sen
 Dificuldades: interpretar a saída do comando lsusb e obter os valores hexadecimais. 
 
 <img width="740" height="187" alt="Screenshot_20260513_191324" src="https://github.com/user-attachments/assets/157b7595-5bfc-43f2-b8ca-855942715a02" />
+
+
+Participantes: João Graça, 
