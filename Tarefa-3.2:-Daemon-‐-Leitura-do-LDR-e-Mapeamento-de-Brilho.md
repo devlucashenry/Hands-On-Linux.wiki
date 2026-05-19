@@ -7,4 +7,5 @@ Um Daemon é um programa de computador em sistemas Unix que é executado em segu
 ## 3. Alteração do LDR via Mock e reação do Daemon
 
 ## 4. Dificuldades Encontradas
-A dificuldade mais crítica encontrada nessa tarefa foi no que tange à função ldr_to_percent(). Tivemos dificuldade
+A dificuldade mais crítica encontrada nessa tarefa foi no que tange à função ldr_to_percent(). Tivemos dificuldade.
+Alem disso tivemos dificuldade de entender o processo de comunicação e definição da daemon com a mock.
