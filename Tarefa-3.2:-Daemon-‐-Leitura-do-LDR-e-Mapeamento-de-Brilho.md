@@ -3,8 +3,10 @@
 Um Daemon é um programa de computador em sistemas Unix que é executado em segundo plano, operando sem o controle direto de um usuário interativo. Possui a função de garantir que serviços e tarefas essenciais de funcionamento do computador estejam funcionando.
 
 ## 2. Leitura do LDR pelo Daemon
+<img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/dd9cbf18-5081-4ed1-a382-75589eb63f59" />
 
 ## 3. Alteração do LDR via Mock e reação do Daemon
+<img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/c6154713-6794-4294-b7fc-e0b2e9d105e1" />
 
 ## 4. Dificuldades Encontradas
 A dificuldade mais crítica encontrada nessa tarefa foi no que tange à função ldr_to_percent(). Tivemos dificuldade.
